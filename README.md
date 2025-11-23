@@ -42,6 +42,3 @@ Safe, comfortable and well-organized
 
 Covers all major attractions in a single plan
 
-📍 Start Your Royal Journey
-
-Book your Rajasthan Tour Package From Jaipur at 4599/- and explore the true beauty of Rajasthan with comfort and affordability.
